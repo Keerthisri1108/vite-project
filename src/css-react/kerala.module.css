@@ -1,0 +1,13 @@
+.heading {
+  color: rgb(123, 173, 123);
+  font-size: 28px;
+  text-decoration: underline;
+  text-transform: lowercase;
+}
+
+.para {
+  color: black;
+  font-size: 16px;
+  margin-top: 10px;
+  text-shadow: 12px 12px 0 rgba(0, 0, 0, 0.2);
+}

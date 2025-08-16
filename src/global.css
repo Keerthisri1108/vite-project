@@ -1,0 +1,161 @@
+/* Global Styles */
+h1{
+    color: rgb(195, 34, 231);
+    font-size: 24px;
+    
+/* text-decoration: underline; */
+}
+p{
+    color: green;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+h3{
+    color: rgb(196, 78, 98);
+    font-size: 20px;
+    text-decoration: underline;
+}
+ol{
+    list-style-type:circle;
+    margin-left: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+
+}
+/* Universal selectors */
+*{
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    /* height: 100%; */
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: #12b5b8;
+    
+    height: 9vh;
+    width: 100%;
+    padding: 10px 14px;
+
+}
+
+.Logo {
+    text-transform: uppercase;
+    float: left;
+    color: white;
+    font-size: 24px;
+    font-style: italic;
+    font-variant: small-caps;
+
+    
+    width: 50%;
+    margin: 5px;
+    padding: 10px 14px; 
+
+}
+
+.nav-links{
+    float: right;
+    padding: 10px 14px;
+    list-style: none;
+    display: flex;
+    font-size: 18px;
+    gap: 20px;
+    
+}
+.nav-links li {
+    /* font-size: x-large; */
+    display: inline;
+    color: white;
+    text-decoration: none;
+    background-color: #12b5b8;
+    border-radius: 4px;
+    font-style: italic ;
+    font-weight: bold;
+    padding: 5px 10px;
+
+}
+/* User Container */
+.userContainer {
+    display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   margin: 20px;
+   justify-content: space-between;
+}
+
+.user{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px;
+    
+}
+
+.userImage{
+    display:flexbox;
+    width: 300px;
+    height: 300px;
+
+}
+
+.userName{
+    color: rgb(196, 78, 98);
+    font-size: 20px;
+    text-decoration: underline;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+    text-align: center;
+}
+
+
+/* Product Container */
+.productContainer{
+    display: flex;
+    flex-wrap: wrap;
+    width: full-width;
+    height: 1000px;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+
+}
+
+.product{
+    display: flex;
+    flex-direction: row;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.productImage{
+    display: inline-block;
+    width: 25%;
+    height: 10%;
+}
+
+.productTitle{
+    color: rgb(225, 118, 60);   
+    font-size: 20px;
+    padding-top: 14%;
+    text-decoration: underline;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+    text-align: left;
+}
+
+.productPrice{
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: green;
+}
